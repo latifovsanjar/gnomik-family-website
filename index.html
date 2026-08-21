@@ -6,42 +6,6 @@
   <title>Gnomik Family — Oilaviy kafe va restoran | Rishton</title>
   <meta name="description" content="Gnomik Family — Rishton shahridagi oilaviy kafe va restoran. Mazali milliy va Yevropa taomlari, pizza, kaboblar, shirinliklar hamda bolalar maydonchasi.">
   
-  <!-- Open Graph -->
-  <meta property="og:title" content="Gnomik Family — Oilaviy kafe va restoran">
-  <meta property="og:description" content="Gnomik Family — mazali taomlar va unutilmas lahzalar maskani.">
-  <meta property="og:type" content="website">
-
-  <!-- Schema.org LocalBusiness -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Restaurant",
-    "name": "Gnomik Family",
-    "telephone": "+998770007575",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Rishton",
-      "addressRegion": "Farg‘ona viloyati",
-      "addressCountry": "UZ"
-    },
-    "servesCuisine": ["Uzbek", "European", "Pizza", "Desserts"],
-    "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-        "opens": "09:00",
-        "closes": "01:00"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": "Sunday",
-        "opens": "10:00",
-        "closes": "22:00"
-      }
-    ]
-  }
-  </script>
-
   <style>
     :root {
       --bg-cream: #FDFBF7;
@@ -110,7 +74,7 @@
 </head>
 <body>
 
-  <!-- Navigation -->
+  <!-- Updated Navigation Order -->
   <header>
     <div class="nav-container">
       <a href="#" class="logo">Gnomik Family</a>
@@ -118,10 +82,9 @@
       <ul class="nav-links" id="navLinks">
         <li><a href="#home">Bosh sahifa</a></li>
         <li><a href="#taomlar">Taomlarimiz</a></li>
-        <li><a href="#about">Biz haqimizda</a></li>
         <li><a href="#suratlar">Suratlar</a></li>
         <li><a href="#bayramlar">Bayramlar</a></li>
-        <li><a href="#manzilimiz">Manzilimiz</a></li>
+        <li><a href="#about">Biz haqimizda</a></li>
         <li><a href="#boglanish">Bog‘lanish</a></li>
       </ul>
     </div>
@@ -146,7 +109,6 @@
   <section id="taomlar">
     <h2 class="section-title">Taomlarimiz</h2>
     <div class="card-grid">
-      <!-- Pizza -->
       <div class="card">
         <img src="placeholder-pizza.jpg" alt="Pizza">
         <div class="card-body">
@@ -155,7 +117,6 @@
           <div class="price-tag">Narxi: ___ so‘m</div>
         </div>
       </div>
-      <!-- Kabob -->
       <div class="card">
         <img src="placeholder-kebab.jpg" alt="Kabob">
         <div class="card-body">
@@ -164,7 +125,6 @@
           <div class="price-tag">Narxi: ___ so‘m</div>
         </div>
       </div>
-      <!-- Muzqaymoq -->
       <div class="card">
         <img src="placeholder-icecream.jpg" alt="Gnomik muzqaymoqlari">
         <div class="card-body">
@@ -173,7 +133,6 @@
           <div class="price-tag">Narxi: ___ so‘m</div>
         </div>
       </div>
-      <!-- Shirinlik -->
       <div class="card">
         <img src="placeholder-dessert.jpg" alt="Shirinlik">
         <div class="card-body">
@@ -182,7 +141,6 @@
           <div class="price-tag">Narxi: ___ so‘m</div>
         </div>
       </div>
-      <!-- Tort -->
       <div class="card">
         <img src="placeholder-cake.jpg" alt="Tort">
         <div class="card-body">
@@ -197,7 +155,7 @@
     </div>
   </section>
 
-  <!-- Featured Items Section -->
+  <!-- Popular Food Section -->
   <section style="background: rgba(28,59,43,0.03); border-radius: var(--radius);">
     <h2 class="section-title">Eng ko‘p tanlanadiganlar</h2>
     <div class="card-grid">
@@ -232,30 +190,8 @@
     </div>
   </section>
 
-  <!-- About Section -->
-  <section id="about">
-    <h2 class="section-title">Gnomik Family haqida</h2>
-    <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem;">
-      Gnomik Family — Rishton shahridagi oilaviy kafe bo‘lib, mazali taomlar va yoqimli muhitni bir joyda jamlaydi. Bu yerda oilangiz, do‘stlaringiz va yaqinlaringiz bilan vaqt o‘tkazishingiz mumkin.
-    </p>
-    <div class="card-grid">
-      <div class="card" style="padding: 1.5rem; text-align: center;">
-        <h3>Oilaviy muhit</h3>
-        <p>Tinch va shinam joy.</p>
-      </div>
-      <div class="card" style="padding: 1.5rem; text-align: center;">
-        <h3>Bolalar uchun qulay joy</h3>
-        <p>Bolalar maydonchasi mavjud.</p>
-      </div>
-      <div class="card" style="padding: 1.5rem; text-align: center;">
-        <h3>Milliy va Yevropa taomlari</h3>
-        <p>Keng assortimentdagi taomlar.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Family Section -->
-  <section style="background: var(--primary-green); color: white; border-radius: var(--radius); text-align: center;">
+  <!-- Family & Children Section -->
+  <section style="background: var(--primary-green); color: white; border-radius: var(--radius); text-align: center; margin-top: 2rem; margin-bottom: 2rem;">
     <h2 style="color: var(--bg-cream); margin-bottom: 1rem;">Barcha oila uchun qulay maskan</h2>
     <p style="max-width: 700px; margin: 0 auto 1.5rem;">
       Farzandlaringiz bilan maroqli vaqt o‘tkazing, mazali taomlardan bahramand bo‘ling va oilaviy davrangizni yanada yoqimli qiling.
@@ -283,31 +219,49 @@
     </div>
   </section>
 
-  <!-- Location & Map -->
-  <section id="manzilimiz">
-    <h2 class="section-title">Bizni toping</h2>
-    <div style="text-align: center; max-width: 700px; margin: 0 auto;">
-      <p>Gnomik Family Rishton shahridagi madaniyat va istirohat bog‘i hududida joylashgan.</p>
-      <br>
+  <!-- Biz Haqimizda (Includes Location / Manzilimiz Inside) -->
+  <section id="about" style="background: var(--card-bg); border-radius: var(--radius); box-shadow: var(--shadow); margin-top: 2rem;">
+    <h2 class="section-title">Gnomik Family haqida</h2>
+    <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem; font-size: 1.1rem;">
+      Gnomik Family — Rishton shahridagi oilaviy kafe bo‘lib, mazali taomlar va yoqimli muhitni bir joyda jamlaydi. Bu yerda oilangiz, do‘stlaringiz va yaqinlaringiz bilan vaqt o‘tkazishingiz mumkin.
+    </p>
+    
+    <div class="card-grid" style="margin-bottom: 3rem;">
+      <div class="card" style="padding: 1.5rem; text-align: center;">
+        <h3>Oilaviy muhit</h3>
+        <p>Tinch va shinam joy.</p>
+      </div>
+      <div class="card" style="padding: 1.5rem; text-align: center;">
+        <h3>Bolalar uchun qulay joy</h3>
+        <p>Bolalar maydonchasi mavjud.</p>
+      </div>
+      <div class="card" style="padding: 1.5rem; text-align: center;">
+        <h3>Milliy va Yevropa taomlari</h3>
+        <p>Keng assortimentdagi taomlar.</p>
+      </div>
+    </div>
+
+    <!-- Location details merged inside Biz Haqimizda -->
+    <div style="text-align: center; border-top: 1px solid #eee; padding-top: 2rem;">
+      <h3 style="color: var(--primary-green); margin-bottom: 1rem;">Bizning Manzilimiz</h3>
+      <p style="margin-bottom: 0.5rem;">Gnomik Family Rishton shahridagi madaniyat va istirohat bog‘i hududida joylashgan.</p>
       <p><strong>Manzil:</strong> Rishton, Farg‘ona viloyati, O‘zbekiston</p>
-      <p><strong>Telefon:</strong> +998 77 000 75 75</p>
       <p><strong>Ish vaqti:</strong> Dushanba–Shanba: 09:00–01:00 | Yakshanba: 10:00–22:00</p>
       <div class="hero-buttons" style="margin-top: 1.5rem;">
         <a href="https://maps.google.com" target="_blank" class="btn btn-primary">Yo‘lni ko‘rsatish</a>
-        <a href="tel:+998770007575" class="btn btn-secondary">Qo‘ng‘iroq qilish</a>
       </div>
     </div>
   </section>
 
-  <!-- Contact Section -->
-  <section id="boglanish" style="background: var(--card-bg); border-radius: var(--radius); box-shadow: var(--shadow);">
+  <!-- Contact Section (Last Section) -->
+  <section id="boglanish">
     <h2 class="section-title">Biz bilan bog‘laning</h2>
     <p style="text-align: center; margin-bottom: 1.5rem;">
       Savollar, buyurtmalar yoki bayram tadbirlari bo‘yicha biz bilan bog‘lanishingiz mumkin.
     </p>
     <div style="text-align: center;">
-      <p><strong>Telefon:</strong> +998 77 000 75 75</p>
-      <p><strong>Telegram:</strong> @gnomik_admin</p>
+      <p style="font-size: 1.1rem; margin-bottom: 0.5rem;"><strong>Telefon:</strong> +998 77 000 75 75</p>
+      <p style="font-size: 1.1rem;"><strong>Telegram:</strong> @gnomik_admin</p>
       <div class="hero-buttons" style="margin-top: 1.5rem;">
         <a href="tel:+998770007575" class="btn btn-primary">Qo‘ng‘iroq qilish</a>
         <a href="https://t.me/gnomik_admin" target="_blank" class="btn btn-secondary" style="background: #229ED9; color: white;">Telegram orqali yozish</a>
