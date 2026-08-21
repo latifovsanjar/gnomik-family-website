@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gnomik Family — Oilaviy kafe va restoran | Rishton</title>
+  <meta name="description" content="Gnomik Family — Rishton shahridagi oilaviy kafe va restoran. Mazali milliy va Yevropa taomlari, pizza, kaboblar, shirinliklar hamda bolalar maydonchasi.">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Gnomik Family — Oilaviy kafe va restoran">
+  <meta property="og:description" content="Gnomik Family — mazali taomlar va unutilmas lahzalar maskani.">
+  <meta property="og:type" content="website">
+
+  <!-- Schema.org LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Gnomik Family",
+    "telephone": "+998770007575",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Rishton",
+      "addressRegion": "Farg‘ona viloyati",
+      "addressCountry": "UZ"
+    },
+    "servesCuisine": ["Uzbek", "European", "Pizza", "Desserts"],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "09:00",
+        "closes": "01:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "10:00",
+        "closes": "22:00"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-cream: #FDFBF7;
+      --primary-green: #1C3B2B;
+      --accent-gold: #D97736;
+      --text-dark: #2B2B2B;
+      --card-bg: #FFFFFF;
+      --radius: 12px;
+      --shadow: 0 4px 15px rgba(0,0,0,0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    html { scroll-behavior: smooth; }
+    body { background-color: var(--bg-cream); color: var(--text-dark); line-height: 1.6; }
+
+    /* Sticky Navigation */
+    header { position: sticky; top: 0; background: var(--primary-green); color: white; z-index: 1000; box-shadow: var(--shadow); }
+    .nav-container { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; max-width: 1200px; margin: 0 auto; }
+    .logo { font-size: 1.4rem; font-weight: bold; color: var(--bg-cream); text-decoration: none; }
+    .nav-links { display: flex; gap: 1.2rem; list-style: none; }
+    .nav-links a { color: var(--bg-cream); text-decoration: none; font-weight: 500; font-size: 0.95rem; }
+    .nav-links a:hover { color: var(--accent-gold); }
+    .menu-btn { display: none; background: none; border: none; color: white; font-size: 1.5rem; cursor: pointer; }
+
+    /* Hero Section */
+    .hero { background: linear-gradient(rgba(28,59,43,0.85), rgba(28,59,43,0.85)), url('hero-bg.jpg') center/cover; color: white; text-align: center; padding: 5rem 1.5rem; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 0.8rem; line-height: 1.2; }
+    .hero p { font-size: 1.15rem; margin-bottom: 1.5rem; opacity: 0.9; max-width: 700px; margin-left: auto; margin-right: auto; }
+    .hero-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1rem; }
+
+    /* Buttons */
+    .btn { display: inline-block; padding: 0.8rem 1.6rem; border-radius: var(--radius); text-decoration: none; font-weight: bold; transition: background 0.2s, transform 0.1s; }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--accent-gold); color: white; }
+    .btn-secondary { background: white; color: var(--primary-green); }
+
+    /* Layout & Sections */
+    section { padding: 4rem 1.5rem; max-width: 1200px; margin: 0 auto; }
+    .section-title { text-align: center; font-size: 2rem; color: var(--primary-green); margin-bottom: 2rem; }
+    .slogan-banner { text-align: center; background: var(--primary-green); color: var(--bg-cream); padding: 1.5rem; font-style: italic; font-size: 1.1rem; margin: 2rem 0; }
+
+    /* Cards & Grids */
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+    .card { background: var(--card-bg); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+    .card img { width: 100%; height: 200px; object-fit: cover; background-color: #eee; }
+    .card-body { padding: 1.25rem; }
+    .price-tag { color: var(--accent-gold); font-weight: bold; margin-top: 0.5rem; font-size: 1.1rem; }
+
+    /* Gallery Grid */
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+    .gallery-item img { width: 100%; height: 180px; object-fit: cover; border-radius: var(--radius); }
+
+    /* Footer */
+    footer { background: var(--primary-green); color: white; padding: 3rem 1.5rem 1rem; margin-top: 3rem; }
+    .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; max-width: 1200px; margin: 0 auto; }
+    .footer-bottom { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.15); font-size: 0.9rem; }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      .nav-links { display: none; width: 100%; flex-direction: column; padding-top: 1rem; }
+      .nav-links.active { display: flex; }
+      .menu-btn { display: block; }
+      .hero h1 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">Gnomik Family</a>
+      <button class="menu-btn" onclick="toggleNav()">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Bosh sahifa</a></li>
+        <li><a href="#taomlar">Taomlarimiz</a></li>
+        <li><a href="#about">Biz haqimizda</a></li>
+        <li><a href="#suratlar">Suratlar</a></li>
+        <li><a href="#bayramlar">Bayramlar</a></li>
+        <li><a href="#manzilimiz">Manzilimiz</a></li>
+        <li><a href="#boglanish">Bog‘lanish</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero" id="home">
+    <h1>Gnomik Family — mazali taomlar va unutilmas lahzalar maskani</h1>
+    <p>Rishtonning sevimli oilaviy kafesida yaqinlaringiz bilan mazali taomlardan bahramand bo‘ling.</p>
+    <div class="hero-buttons">
+      <a href="#taomlar" class="btn btn-primary">Taomlarni ko‘rish</a>
+      <a href="#boglanish" class="btn btn-secondary">Biz bilan bog‘lanish</a>
+    </div>
+    <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.9;">📍 Rishton, Farg‘ona viloyati</p>
+  </div>
+
+  <div class="slogan-banner">
+    "Oilaviy davralar uchun eng yaxshi manzil."
+  </div>
+
+  <!-- Menu Section -->
+  <section id="taomlar">
+    <h2 class="section-title">Taomlarimiz</h2>
+    <div class="card-grid">
+      <!-- Pizza -->
+      <div class="card">
+        <img src="placeholder-pizza.jpg" alt="Pizza">
+        <div class="card-body">
+          <h3>Pizza</h3>
+          <p>Mazali va yangi tayyorlangan pizza.</p>
+          <div class="price-tag">Narxi: ___ so‘m</div>
+        </div>
+      </div>
+      <!-- Kabob -->
+      <div class="card">
+        <img src="placeholder-kebab.jpg" alt="Kabob">
+        <div class="card-body">
+          <h3>Kabob</h3>
+          <p>Yangi tayyorlangan shirali kabob.</p>
+          <div class="price-tag">Narxi: ___ so‘m</div>
+        </div>
+      </div>
+      <!-- Muzqaymoq -->
+      <div class="card">
+        <img src="placeholder-icecream.jpg" alt="Gnomik muzqaymoqlari">
+        <div class="card-body">
+          <h3>Gnomik muzqaymoqlari</h3>
+          <p>Mazali va salqin muzqaymoqlardan bahramand bo‘ling.</p>
+          <div class="price-tag">Narxi: ___ so‘m</div>
+        </div>
+      </div>
+      <!-- Shirinlik -->
+      <div class="card">
+        <img src="placeholder-dessert.jpg" alt="Shirinlik">
+        <div class="card-body">
+          <h3>Shirinlik</h3>
+          <p>Choy bilan ajoyib uyg‘unlashadigan mazali shirinlik.</p>
+          <div class="price-tag">Narxi: ___ so‘m</div>
+        </div>
+      </div>
+      <!-- Tort -->
+      <div class="card">
+        <img src="placeholder-cake.jpg" alt="Tort">
+        <div class="card-body">
+          <h3>Tort</h3>
+          <p>Bayramlar va maxsus kunlar uchun tortlar.</p>
+          <div class="price-tag">Narxi: ___ so‘m</div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align: center; margin-top: 2rem;">
+      <a href="#boglanish" class="btn btn-primary">Barcha taomlarni ko‘rish</a>
+    </div>
+  </section>
+
+  <!-- Featured Items Section -->
+  <section style="background: rgba(28,59,43,0.03); border-radius: var(--radius);">
+    <h2 class="section-title">Eng ko‘p tanlanadiganlar</h2>
+    <div class="card-grid">
+      <div class="card">
+        <img src="placeholder-pizza.jpg" alt="Pizza">
+        <div class="card-body">
+          <h3>Pizza</h3>
+          <p>Ajoyib masaliqlar bilan pishirilgan issiq pizza.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="placeholder-kebab.jpg" alt="Kabob">
+        <div class="card-body">
+          <h3>Kabob</h3>
+          <p>Mangalda tayyorlangan shirali va mazali kaboblar.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="placeholder-icecream.jpg" alt="Muzqaymoq">
+        <div class="card-body">
+          <h3>Muzqaymoq</h3>
+          <p>Salqin va turli xil ta'mli muzqaymoqlar.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="placeholder-dessert.jpg" alt="Shirinliklar">
+        <div class="card-body">
+          <h3>Shirinliklar</h3>
+          <p>Har kuni yangi va mazali tayyorlanadigan shirinliklar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2 class="section-title">Gnomik Family haqida</h2>
+    <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem;">
+      Gnomik Family — Rishton shahridagi oilaviy kafe bo‘lib, mazali taomlar va yoqimli muhitni bir joyda jamlaydi. Bu yerda oilangiz, do‘stlaringiz va yaqinlaringiz bilan vaqt o‘tkazishingiz mumkin.
+    </p>
+    <div class="card-grid">
+      <div class="card" style="padding: 1.5rem; text-align: center;">
+        <h3>Oilaviy muhit</h3>
+        <p>Tinch va shinam joy.</p>
+      </div>
+      <div class="card" style="padding: 1.5rem; text-align: center;">
+        <h3>Bolalar uchun qulay joy</h3>
+        <p>Bolalar maydonchasi mavjud.</p>
+      </div>
+      <div class="card" style="padding: 1.5rem; text-align: center;">
+        <h3>Milliy va Yevropa taomlari</h3>
+        <p>Keng assortimentdagi taomlar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Family Section -->
+  <section style="background: var(--primary-green); color: white; border-radius: var(--radius); text-align: center;">
+    <h2 style="color: var(--bg-cream); margin-bottom: 1rem;">Barcha oila uchun qulay maskan</h2>
+    <p style="max-width: 700px; margin: 0 auto 1.5rem;">
+      Farzandlaringiz bilan maroqli vaqt o‘tkazing, mazali taomlardan bahramand bo‘ling va oilaviy davrangizni yanada yoqimli qiling.
+    </p>
+    <p><strong>✨ Bolalar maydonchasi mavjud</strong></p>
+  </section>
+
+  <!-- Events Section -->
+  <section id="bayramlar" style="text-align: center;">
+    <h2 class="section-title">Quvonchli kunlaringizni biz bilan nishonlang</h2>
+    <p style="max-width: 700px; margin: 0 auto 1.5rem;">
+      Tug‘ilgan kunlar va boshqa oilaviy tadbirlaringiz uchun Gnomik Family’da yoqimli muhit.
+    </p>
+    <a href="https://t.me/gnomik_admin" target="_blank" class="btn btn-primary">Bayram haqida bog‘lanish</a>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="suratlar">
+    <h2 class="section-title">Gnomik Family’dan lavhalar</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="placeholder-food.jpg" alt="Taomlar"></div>
+      <div class="gallery-item"><img src="placeholder-dessert.jpg" alt="Shirinliklar"></div>
+      <div class="gallery-item"><img src="placeholder-restaurant.jpg" alt="Restoran"></div>
+      <div class="gallery-item"><img src="placeholder-family.jpg" alt="Oilaviy davralar"></div>
+    </div>
+  </section>
+
+  <!-- Location & Map -->
+  <section id="manzilimiz">
+    <h2 class="section-title">Bizni toping</h2>
+    <div style="text-align: center; max-width: 700px; margin: 0 auto;">
+      <p>Gnomik Family Rishton shahridagi madaniyat va istirohat bog‘i hududida joylashgan.</p>
+      <br>
+      <p><strong>Manzil:</strong> Rishton, Farg‘ona viloyati, O‘zbekiston</p>
+      <p><strong>Telefon:</strong> +998 77 000 75 75</p>
+      <p><strong>Ish vaqti:</strong> Dushanba–Shanba: 09:00–01:00 | Yakshanba: 10:00–22:00</p>
+      <div class="hero-buttons" style="margin-top: 1.5rem;">
+        <a href="https://maps.google.com" target="_blank" class="btn btn-primary">Yo‘lni ko‘rsatish</a>
+        <a href="tel:+998770007575" class="btn btn-secondary">Qo‘ng‘iroq qilish</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="boglanish" style="background: var(--card-bg); border-radius: var(--radius); box-shadow: var(--shadow);">
+    <h2 class="section-title">Biz bilan bog‘laning</h2>
+    <p style="text-align: center; margin-bottom: 1.5rem;">
+      Savollar, buyurtmalar yoki bayram tadbirlari bo‘yicha biz bilan bog‘lanishingiz mumkin.
+    </p>
+    <div style="text-align: center;">
+      <p><strong>Telefon:</strong> +998 77 000 75 75</p>
+      <p><strong>Telegram:</strong> @gnomik_admin</p>
+      <div class="hero-buttons" style="margin-top: 1.5rem;">
+        <a href="tel:+998770007575" class="btn btn-primary">Qo‘ng‘iroq qilish</a>
+        <a href="https://t.me/gnomik_admin" target="_blank" class="btn btn-secondary" style="background: #229ED9; color: white;">Telegram orqali yozish</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3>Gnomik Family</h3>
+        <p>Rishton, Farg‘ona viloyati, O‘zbekiston</p>
+      </div>
+      <div>
+        <h4>Bog‘lanish</h4>
+        <p>+998 77 000 75 75</p>
+        <p>@gnomik_admin</p>
+      </div>
+      <div>
+        <h4>Ish vaqti</h4>
+        <p>Dushanba–Shanba: 09:00–01:00</p>
+        <p>Yakshanba: 10:00–22:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Gnomik Family. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      const navLinks = document.getElementById('navLinks');
+      navLinks.classList.toggle('active');
+    }
+  </script>
+</body>
+</html>
